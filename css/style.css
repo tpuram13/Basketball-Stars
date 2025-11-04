@@ -1,0 +1,17 @@
+body{
+  background-color: orangered;
+  font-family:sans-serif;
+}
+.index-pictures{
+  width: 200px;
+  height: 250px;
+  border-width: 10px;
+  border-color:black;
+  border-style:double;
+  border-radius: 10px;
+}
+hr{
+  border-style: solid;
+  border-color: black;
+  border-width: 1px
+}
